@@ -1,0 +1,98 @@
+/* Ensure the html and body take full height */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Root container fills the viewport height and uses flex layout */
+.wrapper {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f9fafb;
+  font-family: Arial, sans-serif;
+}
+
+/* Header does not shrink, takes space as needed */
+.header {
+  flex-shrink: 0;
+  padding: 16px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+/* Messages container grows and scrolls internally */
+.messages {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 16px;
+  background: #ffffff;
+}
+
+/* Input bar fixed height, does not shrink */
+.inputBar {
+  flex-shrink: 0;
+  padding: 16px;
+  background: white;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Composer form styling */
+.composer {
+  display: flex;
+  gap: 8px;
+}
+
+/* Input expands to fill available width */
+.input {
+  flex-grow: 1;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Send button styling */
+.sendBtn {
+  background-color: #6366f1;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.sendBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Message bubbles and lines simplified for brevity */
+.line {
+  margin-bottom: 12px;
+}
+.lineUser {
+  text-align: right;
+}
+.lineAssistant {
+  text-align: left;
+}
+.bubble {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 16px;
+  max-width: 70%;
+  white-space: pre-wrap;
+}
+.bubbleUser {
+  background-color: #6366f1;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+.bubbleAssistant {
+  background-color: #e5e7eb;
+  color: #374151;
+  border-bottom-left-radius: 4px;
+}
